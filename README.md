@@ -1,4 +1,4 @@
-# ECE M216A Fall 2026 Final Project — Group 1
+# Power Gated Functional Unit Dispatcher
 
 RTL design, verification and optimization of `Project_Top`: a 3-entry
 request FIFO, a dispatcher, a per-FU power controller (10-cycle wake-up)
