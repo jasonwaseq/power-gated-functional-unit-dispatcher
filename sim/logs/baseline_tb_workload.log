@@ -1,0 +1,56 @@
+# do run_sim.do baseline tb_workload
+# Model Technology ModelSim DE vlog 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 09:29:10 on Nov 25,2026
+# vlog -work work ../../rtl/baseline/Lab2_ALU.v ../../rtl/baseline/Project_Top.v ../../rtl/baseline/dispatcher.v ../../rtl/baseline/fu_adder.v ../../rtl/baseline/fu_alu.v ../../rtl/baseline/fu_regfile.v ../../rtl/baseline/kogge_stone_64.v ../../rtl/baseline/power_ctrl.v ../../rtl/baseline/req_fifo.v ../../tb/tb_workload.v 
+# -- Compiling module Lab2_ALU
+# -- Compiling module Project_Top
+# -- Compiling module dispatcher
+# -- Compiling module fu_adder
+# -- Compiling module fu_alu
+# -- Compiling module fu_regfile
+# -- Compiling module kogge_stone_64
+# -- Compiling module power_ctrl
+# -- Compiling module req_fifo
+# -- Compiling module tb_workload
+# 
+# Top level modules:
+# 	tb_workload
+# End time: 09:29:10 on Nov 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -voptargs="+acc" work.tb_workload 
+# Start time: 09:29:10 on Nov 25,2026
+# //  ModelSim DE 2024.2 May 20 2024 Linux 4.18.0-553.123.1.el8_10.x86_64
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_workload
+# Loading work.Project_Top
+# Loading work.req_fifo
+# Loading work.power_ctrl
+# Loading work.dispatcher
+# Loading work.fu_alu
+# Loading work.Lab2_ALU
+# Loading work.fu_adder
+# Loading work.kogge_stone_64
+# Loading work.fu_regfile
+# =================================================
+#  WORKLOAD (seed 216): 300 requests issued
+#  completed requests   = 300
+#  elapsed cycles       = 4401  (2640600 ps at 600 ps/cycle)
+#  measurement interval = 3300 ps .. 2643900 ps (VCD times)
+#  errors               = 0
+#  *** WORKLOAD PASSED ***
+# =================================================
+# ** Note: $finish    : ../../tb/tb_workload.v(187)
+#    Time: 2643901 ps  Iteration: 0  Instance: /tb_workload
+# End time: 09:29:10 on Nov 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

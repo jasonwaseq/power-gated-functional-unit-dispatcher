@@ -1,0 +1,101 @@
+# do run_sim.do optimized tb_Project_Top
+# Model Technology ModelSim DE vlog 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 09:29:16 on Nov 25,2026
+# vlog -work work ../../rtl/optimized/Project_Top.v ../../rtl/optimized/dispatcher.v ../../rtl/optimized/fu_adder.v ../../rtl/optimized/fu_alu.v ../../rtl/optimized/fu_regfile.v ../../rtl/optimized/power_ctrl.v ../../rtl/optimized/req_fifo.v ../../tb/tb_Project_Top.v 
+# -- Compiling module Project_Top
+# -- Compiling module dispatcher
+# -- Compiling module fu_adder
+# -- Compiling module fu_alu
+# -- Compiling module fu_regfile
+# -- Compiling module power_ctrl
+# -- Compiling module req_fifo
+# -- Compiling module tb_Project_Top
+# 
+# Top level modules:
+# 	tb_Project_Top
+# End time: 09:29:16 on Nov 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -voptargs="+acc" work.tb_Project_Top 
+# Start time: 09:29:16 on Nov 25,2026
+# //  ModelSim DE 2024.2 May 20 2024 Linux 4.18.0-553.123.1.el8_10.x86_64
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_Project_Top
+# Loading work.Project_Top
+# Loading work.req_fifo
+# Loading work.power_ctrl
+# Loading work.dispatcher
+# Loading work.fu_alu
+# Loading work.fu_adder
+# Loading work.fu_regfile
+# T0  reference model vs. ALU boundary table
+# T1  isolated requests, one per unit
+# T2  ALU: all opcodes incl. unused, boundary operands
+# T3  ADD: carry-in, carry-out, full carry propagation
+# T4  REG: reset values, writes, reads, overwrites, retention
+# T5  FIFO: fill, backpressure, enqueue+dequeue when full, wraparound
+# T6  consecutive requests: same FU and alternating FUs
+# T7  reset during wake-up, during execution, with FIFO full
+# T8  randomized sequence: 3000 requests, seed 216, random resets
+# 
+# =================================================================
+#  COVERAGE
+# =================================================================
+#   ALU op 000 A+B : 227
+#   ALU op 001 A-B : 226
+#   ALU op 010 A*B : 218
+#   ALU op 011 A&B : 230
+#   ALU op 100 A^B : 223
+#   ALU op 101 unused : 235
+#   ALU op 110 4*(A-B) : 227
+#   ALU op 111 unused : 221
+#   ADD with carry-in : 435
+#   ADD with carry-out : 362
+#   ADD carry through all 64 bits : 15
+#   REG writes : 398
+#   REG reads : 435
+#   REG overwrites : 341
+#   REG reads of retained data : 298
+#   back-to-back accepts : 343
+#   backpressure cycles : 23604
+#   consecutive requests, same FU : 1581
+#   consecutive requests, different FU : 1977
+#   resets with outstanding requests : 8
+#   FIFO empty (cycles) : 1527
+#   FIFO 1 entry (cycles) : 2775
+#   FIFO 2 entries (cycles) : 4516
+#   FIFO full (cycles) : 32653
+#   simultaneous push and pop : 2718
+#   push accepted while full (pop) : 2632
+#   pushes after pointer wraparound : 3592
+#   complete 10-cycle wake-ups : 3566
+#   FU starts : 3567
+#   resets during wake-up : 5
+#   resets during execution : 1
+#   resets with FIFO full : 6
+#   note: starts=3567 wake-ups=3566 (difference = wake-ups cut by reset)
+# =================================================================
+#  LATENCY (cycles)
+#    accept->response : ALU 12..47  ADD 12..47  REG 12..47
+#    wake start->start: ALU 10..10  ADD 10..10  REG 10..10
+#    FU execution (start edge -> done sampled):
+#                       ALU 1..1  ADD 1..1  REG 1..1
+# =================================================================
+#  accepted=3595 responses=3566 canceled_by_reset=29 resets=9 cycles=41495
+#  ERRORS = 0
+#  *** TEST PASSED ***
+# =================================================================
+# ** Note: $finish    : ../../tb/tb_Project_Top.v(874)
+#    Time: 24896701 ps  Iteration: 0  Instance: /tb_Project_Top
+# End time: 09:29:17 on Nov 25,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

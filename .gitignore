@@ -1,0 +1,9 @@
+sim/baseline/
+sim/optimized/
+*.vcd
+*.wlf
+transcript
+syn/outputs/
+syn/fv/
+syn/*.tgz
+syn/genus.*

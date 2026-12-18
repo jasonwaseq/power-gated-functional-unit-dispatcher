@@ -1,0 +1,54 @@
+# do run_sim.do baseline tb_fu_units
+# Model Technology ModelSim DE vlog 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 09:29:01 on Nov 25,2026
+# vlog -work work ../../rtl/baseline/Lab2_ALU.v ../../rtl/baseline/Project_Top.v ../../rtl/baseline/dispatcher.v ../../rtl/baseline/fu_adder.v ../../rtl/baseline/fu_alu.v ../../rtl/baseline/fu_regfile.v ../../rtl/baseline/kogge_stone_64.v ../../rtl/baseline/power_ctrl.v ../../rtl/baseline/req_fifo.v ../../tb/tb_fu_units.v 
+# -- Compiling module Lab2_ALU
+# -- Compiling module Project_Top
+# -- Compiling module dispatcher
+# -- Compiling module fu_adder
+# -- Compiling module fu_alu
+# -- Compiling module fu_regfile
+# -- Compiling module kogge_stone_64
+# -- Compiling module power_ctrl
+# -- Compiling module req_fifo
+# -- Compiling module tb_fu_units
+# 
+# Top level modules:
+# 	Project_Top
+# 	tb_fu_units
+# End time: 09:29:01 on Nov 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -voptargs="+acc" work.tb_fu_units 
+# Start time: 09:29:01 on Nov 25,2026
+# //  ModelSim DE 2024.2 May 20 2024 Linux 4.18.0-553.123.1.el8_10.x86_64
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_fu_units
+# Loading work.fu_alu
+# Loading work.Lab2_ALU
+# Loading work.fu_adder
+# Loading work.kogge_stone_64
+# Loading work.fu_regfile
+# ALU: exhaustive 8 x 256 x 256 ...
+# ADD: corner cases + 20000 random ...
+# REG: reset values, write/read all, overwrite ...
+# =================================================
+#  FU execution latency (start edge -> done sampled)
+#    ALU = 2   ADD = 2   REG = 1 cycles
+#  checks = 544453   errors = 0
+#  *** FU UNIT TEST PASSED ***
+# =================================================
+# ** Note: $finish    : ../../tb/tb_fu_units.v(209)
+#    Time: 979960501 ps  Iteration: 0  Instance: /tb_fu_units
+# End time: 09:29:07 on Nov 25,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
